@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DECRYPT // Love</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="matrix-canvas"></canvas>
+
+  <main class="wrap">
+
+    <section id="panel-login" class="panel">
+      <div class="brand">
+        <div class="logo">⛧</div>
+        <div>
+          <h1 class="title">SECURITY TERMINAL</h1>
+          <p class="subtitle">Unauthorized encrypted payload detected.</p>
+        </div>
+      </div>
+
+      <div class="terminal login-terminal">
+        <div class="scanlines" aria-hidden="true"></div>
+
+        <div class="term-content">
+          <label class="pass-wrap">
+            <span class="pass-label">AUTH</span>
+            <div class="pass-terminal">
+              <input
+                id="password-input"
+                class="pass-input"
+                type="password"
+                placeholder="ENTER PASSWORD"
+                autocomplete="off"
+              />
+            </div>
+          </label>
+
+          <div class="line error hidden" id="auth-error"></div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="decrypt-btn" class="btn" type="button" data-text="DECRYPT">
+          DECRYPT
+        </button>
+        <div class="status" id="status">SYSTEM LOCKED</div>
+      </div>
+
+      <div class="glitch-hint" aria-hidden="true">DO NOT LOOK AWAY</div>
+    </section> 
+    
+    <section id="panel-decrypt" class="panel hidden">
+      <div class="terminal decrypt-terminal">
+        <div class="scanlines" aria-hidden="true"></div>
+        <div class="term-content">
+          <div id="log-lines" class="log-lines" aria-live="polite"></div>
+
+          <div class="progress-wrap">
+            <div class="progress-track">
+              <div id="progress-fill" class="progress-fill"></div>
+            </div>
+            <div class="progress-label">
+              <span id="progress-percent">0%</span>
+            </div>
+          </div>
+
+          <div id="access-granted" class="access-granted hidden">ACCESS GRANTED</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-love" class="panel hidden">
+      <h2 id="love-text" class="love-text">I LOVE YOU</h2>
+    </section>
+
+    <section id="panel-heart-cloud" class="panel hidden">
+      <div class="heart-cloud-stage">
+        <canvas id="heart-cloud-canvas" class="heart-cloud-canvas" aria-label="rotating 3D heart made of the words I love you" role="img"></canvas>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
